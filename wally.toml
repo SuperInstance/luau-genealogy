@@ -1,0 +1,12 @@
+[package]
+name = "superinstance/luau-genealogy"
+version = "0.1.0"
+license = "MIT"
+authors = ["SuperInstance"]
+realm = "shared"
+registry = "https://github.com/UpliftGames/wally-index"
+
+[dependencies]
+
+[index]
+file = "default.project.json"

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://raw.githubusercontent.com/Roblox/rojo/master/schema.json",
+  "name": "luau-genealogy-tests",
+  "tree": {
+    "$className": "DataModel",
+    "ReplicatedStorage": {
+      "GenealogyTree": {
+        "$path": "src"
+      }
+    },
+    "ServerScriptService": {
+      "Tests": {
+        "$path": "tests"
+      }
+    }
+  }
+}
